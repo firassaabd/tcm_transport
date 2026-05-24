@@ -55,5 +55,11 @@
 		<string>This app uses the camera to scan QR codes for shipment pickups.</string>
 		<key>NSPhotoLibraryUsageDescription</key>
 		<string>This app needs access to photos.</string>
+		<key>NSLocalNetworkUsageDescription</key>
+		<string>TamTrak needs local network access for Flutter debugging and development.</string>
+		<key>NSBonjourServices</key>
+		<array>
+			<string>_dartobservatory._tcp</string>
+		</array>
 	</dict>
 </plist>
